@@ -1,6 +1,11 @@
+![Open to Work](https://img.shields.io/badge/Open%20to%20Work-Remote%20SWE%20%7C%20AI%2FML%20%7C%20Data-brightgreen?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=Prnjl8&color=blue&style=flat-square&label=Profile+Views)
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=Prnjl8&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
+
 # Hey, I'm Pranjal Sahu 👋
 
-Full-stack developer & ML practitioner. I build **real systems** — not just CRUD apps.  
+Full-stack developer & ML practitioner. I build **real systems** — not just CRUD apps.
 From real-time transit intelligence to XGBoost risk engines to hardware-integrated health monitoring.
 
 Currently: deepening ML fundamentals and implementing models from scratch.
@@ -17,32 +22,48 @@ I don't just follow tutorials. My projects have real architecture — Redis pub/
 
 ## Tech Stack
 
-**Languages:** JavaScript · Python · TypeScript · SQL  
-**Frontend:** React · Vite · Tailwind CSS · Leaflet.js · Framer Motion  
-**Backend:** Node.js · Express · FastAPI · Flask · Socket.io · Redis  
-**ML / Data:** XGBoost · Scikit-learn · Pandas · Gemini API  
-**Databases:** MongoDB · SQLite · Redis  
-**Tools:** Git · JWT · REST · Mapbox GL JS · Docker  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Prnjl8&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Prnjl8&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
+</p>
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=Prnjl8&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 ---
 
 ## Featured Projects
 
 ### ✈️ [AvRisk — Aviation Disruption Intelligence](https://github.com/Prnjl8/AvRisk)
-XGBoost risk classifier + Google Gemini LLM for real-time flight route disruption prediction.  
-3D WebGL globe via Mapbox GL, automated alternative routing, executive analytics dashboard.  
+XGBoost risk classifier + Google Gemini LLM for real-time flight route disruption prediction.
+3D WebGL globe via Mapbox GL, automated alternative routing, executive analytics dashboard.
 `XGBoost` `Gemini API` `FastAPI` `React` `Mapbox GL` `Python` `Scikit-learn`
 
 ### 🚌 [BusAI Navigator — Real-Time Transit Platform](https://github.com/Prnjl8/busai-navigator)
-Full-stack transit intelligence with live bus telemetry, graph-based multi-criteria routing (Fastest / Clean Air / Safest), Redis pub/sub, AI delay detection via Node.js worker threads.  
+Full-stack transit intelligence with live bus telemetry, graph-based multi-criteria routing (Fastest / Clean Air / Safest), Redis pub/sub, AI delay detection via Node.js worker threads.
 `Node.js` `Socket.io` `Redis` `MongoDB` `React` `Leaflet.js`
 
 ### 🏥 [Health Monitoring System — Hardware + ML](https://github.com/Prnjl8/Health-Monitoring-System)
-Arduino Nano + 3 sensors (heart rate, SpO2, temperature) streaming continuous data to an ML pipeline that predicts risk scores for 17 conditions including bradycardia and sleep apnea.  
+Arduino Nano + 3 sensors (heart rate, SpO2, temperature) streaming continuous data to an ML pipeline predicting risk scores for 17 conditions including bradycardia and sleep apnea.
 `Arduino` `Python` `ML` `MongoDB` `HTML/CSS`
 
 ### 🤖 [Margen AI — Career Intelligence Platform](https://github.com/Prnjl8/Margen)
-Gemini-powered career advisor with personalized roadmaps, skill gap analysis, mock interviews, and OTP auth via Twilio. Visual roadmaps with Mermaid.js.  
+Gemini-powered career advisor with personalized roadmaps, skill gap analysis, mock interviews, and OTP auth via Twilio. Visual roadmaps with Mermaid.js.
 `Gemini API` `Flask` `Python` `SQLite` `Twilio` `Mermaid.js`
 
 ---
@@ -50,13 +71,13 @@ Gemini-powered career advisor with personalized roadmaps, skill gap analysis, mo
 ## Currently
 
 - 🔨 **Building:** ML models from scratch — implementing core algorithms to understand the math, not just the API
-- 📖 **Learning:** Deep ML fundamentals — gradient descent, backprop, decision trees, ensemble methods  
+- 📖 **Learning:** Deep ML fundamentals — gradient descent, backprop, decision trees, ensemble methods
 - 👀 **Open to:** Remote SWE · AI/ML · Data Analytics roles & off-campus placements
 
 ---
 
 ## Let's connect
 
-📧 08pranjal@gmail.com  
-💼 [LinkedIn](https://www.linkedin.com/in/pranjal-sahu087)  
+📧 08pranjal@gmail.com
+💼 [LinkedIn](https://www.linkedin.com/in/pranjal-sahu087)
 🐙 [github.com/Prnjl8](https://github.com/Prnjl8)

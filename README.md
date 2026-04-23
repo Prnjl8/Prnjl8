@@ -6,7 +6,7 @@
 # Hey, I'm Pranjal Sahu 👋
 
 Full-stack developer & ML practitioner. I build **real systems** — not just CRUD apps.
-From real-time transit intelligence to XGBoost risk engines to hardware-integrated health monitoring.
+From real-time transit intelligence to XGBoost risk engines to BLE-connected smartwatch health monitoring.
 
 Currently: deepening ML fundamentals and implementing models from scratch.
 
@@ -16,7 +16,7 @@ Currently: deepening ML fundamentals and implementing models from scratch.
 
 I'm a SWE & AI/ML developer who works across the full stack — from WebSocket-powered real-time backends in Node.js to training and deploying ML models in Python. Actively looking for **remote SWE, AI/ML, and data analytics roles** and off-campus placements.
 
-I don't just follow tutorials. My projects have real architecture — Redis pub/sub, graph-based routing, worker threads, XGBoost classifiers, LLM API integration, and actual hardware sensors talking to ML pipelines.
+I don't just follow tutorials. My projects have real architecture — BLE hardware communication, Redis pub/sub, graph-based routing, worker threads, XGBoost classifiers, LLM API integration, and actual smartwatch sensors talking to ML pipelines in real time.
 
 ---
 
@@ -58,9 +58,9 @@ XGBoost risk classifier + Google Gemini LLM for real-time flight route disruptio
 Full-stack transit intelligence with live bus telemetry, graph-based multi-criteria routing (Fastest / Clean Air / Safest), Redis pub/sub, AI delay detection via Node.js worker threads.
 `Node.js` `Socket.io` `Redis` `MongoDB` `React` `Leaflet.js`
 
-### 🏥 [Health Monitoring System — Hardware + ML](https://github.com/Prnjl8/Health-Monitoring-System)
-Arduino Nano + 3 sensors (heart rate, SpO2, temperature) streaming continuous data to an ML pipeline predicting risk scores for 17 conditions including bradycardia and sleep apnea.
-`Arduino` `Python` `ML` `MongoDB` `HTML/CSS`
+### ⌚ [CancerGuard — Smartwatch Health Monitoring](https://github.com/Prnjl8/SmartWatch_health_Dashboard)
+Real-time health monitoring platform capturing vitals (Heart Rate, SpO2, Temperature, IMU) from a smartwatch via Bluetooth Low Energy. Python ML pipeline detects conditions including Tachycardia, Bradycardia, Arrhythmia, Sleep Apnea, and more. Bi-directional BLE alerts sent back to the device when anomalies are severe.
+`Python` `BLE` `Node.js` `Socket.io` `MongoDB` `Chart.js` `Tailwind CSS` `NumPy`
 
 ### 🤖 [Margen AI — Career Intelligence Platform](https://github.com/Prnjl8/Margen)
 Gemini-powered career advisor with personalized roadmaps, skill gap analysis, mock interviews, and OTP auth via Twilio. Visual roadmaps with Mermaid.js.
